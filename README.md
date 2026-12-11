@@ -17,12 +17,14 @@ GVHD: TS. Nguyễn Văn Hiếu · Nhóm biên soạn: Huỳnh Thiện Trí · Di
 
 | Thư mục | Nội dung |
 |---|---|
+| `Lab1/` | Mạch điện một chiều (Kirchhoff, biến đổi mạch, nguồn phụ thuộc) |
+| `Lab2/` | Mạch diode (chỉnh lưu, kẹp, hạn chế biên độ, Zener) |
 | `Lab3/` | Transistor lưỡng cực (BJT) |
 | `Lab4/` | Khuếch đại thuật toán (Op-amp) |
 | `Lab5/` | Transistor hiệu ứng trường (FET) |
 | `Lab6/` | Ôn tập tổng hợp |
 | `Bia/` | Mạch khuếch đại E chung trên bìa tài liệu |
 
-Lab 1, Lab 2 đang hoàn thiện.
+Lab 1 có file cho 10 bài tập chính (bài nâng cao dùng mạch do sinh viên tự chọn). Lab 2 có thêm 3 mạch hướng dẫn (`Lab2Tutorial`, `Lab2TutSine`, `Lab2TutTemp`).
 
-Các file của Lab 3 – Lab 6 đã chạy thử trên LTspice 26.1.1 bản offline; mô hình linh kiện khai báo ngay trong file bằng lệnh `.model`, không cần tải thêm thư viện.
+Các file của Lab 1 – Lab 6 đã chạy thử trên LTspice 26.1.1 bản offline; mô hình linh kiện khai báo ngay trong file bằng lệnh `.model`, không cần tải thêm thư viện.
